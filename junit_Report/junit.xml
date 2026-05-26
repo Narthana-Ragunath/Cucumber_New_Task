@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="1" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="8" time="77.966971">
+    <testcase classname="To do Facebook functionalities for login" name="To pass positive and negative username and password" time="2.217096">
+        <failure message="java.lang.NullPointerException: Cannot invoke &quot;org.openqa.selenium.WebDriver.manage()&quot; because &quot;org.baseclass.BaseClass.driver&quot; is null&#13;&#10;&#9;at org.baseclass.BaseClass.maximizeWindow(BaseClass.java:66)&#13;&#10;&#9;at org.stepdefinition.Hooks.preCond2(Hooks.java:30)&#13;&#10;&#9;at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#13;&#10;&#9;at java.base/java.lang.reflect.Method.invoke(Method.java:580)&#13;&#10;&#9;at cucumber.runtime.Utils$1.call(Utils.java:26)&#13;&#10;&#9;at cucumber.runtime.Timeout.timeout(Timeout.java:16)&#13;&#10;&#9;at cucumber.runtime.Utils.invoke(Utils.java:20)&#13;&#10;&#9;at cucumber.runtime.java.JavaHookDefinition.execute(JavaHookDefinition.java:60)&#13;&#10;&#9;at cucumber.runner.HookDefinitionMatch.runStep(HookDefinitionMatch.java:16)&#13;&#10;&#9;at cucumber.runner.TestStep.executeStep(TestStep.java:63)&#13;&#10;&#9;at cucumber.runner.TestStep.run(TestStep.java:49)&#13;&#10;&#9;at cucumber.runner.TestCase.run(TestCase.java:40)&#13;&#10;&#9;at cucumber.runner.Runner.runPickle(Runner.java:40)&#13;&#10;&#9;at cucumber.runtime.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:146)&#13;&#10;&#9;at cucumber.runtime.junit.FeatureRunner.runChild(FeatureRunner.java:68)&#13;&#10;&#9;at cucumber.runtime.junit.FeatureRunner.runChild(FeatureRunner.java:23)&#13;&#10;&#9;at org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)&#13;&#10;&#9;at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)&#13;&#10;&#9;at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)&#13;&#10;&#9;at org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)&#13;&#10;&#9;at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)&#13;&#10;&#9;at org.junit.runners.ParentRunner.run(ParentRunner.java:363)&#13;&#10;&#9;at cucumber.runtime.junit.FeatureRunner.run(FeatureRunner.java:73)&#13;&#10;&#9;at cucumber.api.junit.Cucumber.runChild(Cucumber.java:124)&#13;&#10;&#9;at cucumber.api.junit.Cucumber.runChild(Cucumber.java:65)&#13;&#10;&#9;at org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)&#13;&#10;&#9;at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)&#13;&#10;&#9;at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)&#13;&#10;&#9;at org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)&#13;&#10;&#9;at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)&#13;&#10;&#9;at cucumber.api.junit.Cucumber$1.evaluate(Cucumber.java:133)&#13;&#10;&#9;at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)&#13;&#10;&#9;at org.junit.runners.ParentRunner.run(ParentRunner.java:363)&#13;&#10;&#9;at org.eclipse.jdt.internal.junit4.runner.JUnit4TestReference.run(JUnit4TestReference.java:93)&#13;&#10;&#9;at org.eclipse.jdt.internal.junit.runner.TestExecution.run(TestExecution.java:40)&#13;&#10;&#9;at org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:520)&#13;&#10;&#9;at org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:748)&#13;&#10;&#9;at org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.run(RemoteTestRunner.java:443)&#13;&#10;&#9;at org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.main(RemoteTestRunner.java:211)&#13;&#10;"><![CDATA[Given To use firefox browser configuration..................................skipped
+When To launch the url for test.............................................skipped
+And To fill positive and negative "facebook@gmail.com" in the textbox.......skipped
+And To pass positive and negative "janedoe@12" in the textbox...............skipped
+Then To click the button to complete login..................................skipped
+
+StackTrace:
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.manage()" because "org.baseclass.BaseClass.driver" is null
+	at org.baseclass.BaseClass.maximizeWindow(BaseClass.java:66)
+	at org.stepdefinition.Hooks.preCond2(Hooks.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at cucumber.runtime.Utils$1.call(Utils.java:26)
+	at cucumber.runtime.Timeout.timeout(Timeout.java:16)
+	at cucumber.runtime.Utils.invoke(Utils.java:20)
+	at cucumber.runtime.java.JavaHookDefinition.execute(JavaHookDefinition.java:60)
+	at cucumber.runner.HookDefinitionMatch.runStep(HookDefinitionMatch.java:16)
+	at cucumber.runner.TestStep.executeStep(TestStep.java:63)
+	at cucumber.runner.TestStep.run(TestStep.java:49)
+	at cucumber.runner.TestCase.run(TestCase.java:40)
+	at cucumber.runner.Runner.runPickle(Runner.java:40)
+	at cucumber.runtime.junit.PickleRunners$NoStepDescriptions.run(PickleRunners.java:146)
+	at cucumber.runtime.junit.FeatureRunner.runChild(FeatureRunner.java:68)
+	at cucumber.runtime.junit.FeatureRunner.runChild(FeatureRunner.java:23)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:363)
+	at cucumber.runtime.junit.FeatureRunner.run(FeatureRunner.java:73)
+	at cucumber.api.junit.Cucumber.runChild(Cucumber.java:124)
+	at cucumber.api.junit.Cucumber.runChild(Cucumber.java:65)
+	at org.junit.runners.ParentRunner$3.run(ParentRunner.java:290)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:71)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:288)
+	at org.junit.runners.ParentRunner.access$000(ParentRunner.java:58)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:268)
+	at cucumber.api.junit.Cucumber$1.evaluate(Cucumber.java:133)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:363)
+	at org.eclipse.jdt.internal.junit4.runner.JUnit4TestReference.run(JUnit4TestReference.java:93)
+	at org.eclipse.jdt.internal.junit.runner.TestExecution.run(TestExecution.java:40)
+	at org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:520)
+	at org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.runTests(RemoteTestRunner.java:748)
+	at org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.run(RemoteTestRunner.java:443)
+	at org.eclipse.jdt.internal.junit.runner.RemoteTestRunner.main(RemoteTestRunner.java:211)
+]]></failure>
+    </testcase>
+    <testcase classname="To do Facebook functionalities for login" name="To pass positive and negative username and password 2" time="9.812519">
+        <system-out><![CDATA[Given To use firefox browser configuration..................................passed
+When To launch the url for test.............................................passed
+And To fill positive and negative "rn1502@gmail.com" in the textbox.........passed
+And To pass positive and negative "johndoe@19" in the textbox...............passed
+Then To click the button to complete login..................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To do Facebook functionalities for login" name="To pass positive and negative username and password 3" time="12.948864">
+        <system-out><![CDATA[Given To use firefox browser configuration..................................passed
+When To launch the url for test.............................................passed
+And To fill positive and negative "narthanapugal@gmail.com" in the textbox..passed
+And To pass positive and negative "lisa@1208" in the textbox................passed
+Then To click the button to complete login..................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To do Facebook functionalities for login" name="To pass positive and negative username and password 4" time="11.56319">
+        <system-out><![CDATA[Given To use firefox browser configuration..................................passed
+When To launch the url for test.............................................passed
+And To fill positive and negative "narthanaragu@gmail.com" in the textbox...passed
+And To pass positive and negative "ragu@1502" in the textbox................passed
+Then To click the button to complete login..................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To do Facebook functionalities for login" name="To create valid facebook account" time="9.835825">
+        <system-out><![CDATA[Given To use edge browser window............................................passed
+When To use facebook url to create account..................................passed
+And To click the button to create a account for login.......................passed
+And To pass values to "Rithuva" for firstname...............................passed
+And To pass values to "Aravindh" for surname................................passed
+And To pass values to "9874562384" for mobile number........................passed
+And To pass values to "janedoe@12" for password.............................passed
+Then To use submit button to finish entries.................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To do Facebook functionalities for login" name="To create valid facebook account 2" time="11.144823">
+        <system-out><![CDATA[Given To use edge browser window............................................passed
+When To use facebook url to create account..................................passed
+And To click the button to create a account for login.......................passed
+And To pass values to "Rishika" for firstname...............................passed
+And To pass values to "Rama" for surname....................................passed
+And To pass values to "7894563219" for mobile number........................passed
+And To pass values to "johndoe@19" for password.............................passed
+Then To use submit button to finish entries.................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To do Facebook functionalities for login" name="To create valid facebook account 3" time="10.413155">
+        <system-out><![CDATA[Given To use edge browser window............................................passed
+When To use facebook url to create account..................................passed
+And To click the button to create a account for login.......................passed
+And To pass values to "Ragunath" for firstname..............................passed
+And To pass values to "Mohan" for surname...................................passed
+And To pass values to "8974523978" for mobile number........................passed
+And To pass values to "lisa@1208" for password..............................passed
+Then To use submit button to finish entries.................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To do Facebook functionalities for login" name="To create valid facebook account 4" time="10.031499">
+        <system-out><![CDATA[Given To use edge browser window............................................passed
+When To use facebook url to create account..................................passed
+And To click the button to create a account for login.......................passed
+And To pass values to "Narthana" for firstname..............................passed
+And To pass values to "Pugalendhi" for surname..............................passed
+And To pass values to "6987542359" for mobile number........................passed
+And To pass values to "ragu@1502" for password..............................passed
+Then To use submit button to finish entries.................................passed
+]]></system-out>
+    </testcase>
+</testsuite>

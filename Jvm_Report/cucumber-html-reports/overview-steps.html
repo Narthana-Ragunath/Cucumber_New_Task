@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+<head>
+  
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+  
+<title>Cucumber Reports  - Steps Overview</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+                <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation"     class="active" ><a href="overview-steps.html">Steps</a></li>
+                <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+    
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+            <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>CucumberScreenshot</td>
+            <td>21 May 2026, 18:36</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+      </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Steps Statistics</h2>
+          <p>The following graph shows step statistics for this build. Below list is based on results.
+ step does not provide information about result then is not listed below.
+ Additionally @Before and @After are not counted because they are part of the scenarios, not steps.</p>
+      </div>
+</div>
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table id="tablesorter" class="stats-table table-hover">
+
+        <thead>
+          <tr class="header">
+            <th>Implementation</th>
+            <th>Occurrences</th>
+            <th>Average duration</th>
+            <th>Max duration</th>
+            <th>Total durations</th>
+            <th>Ratio</th>
+          </tr>
+        </thead>
+
+        <tbody>
+                      <tr>
+              <td class="location">FaceBookOutline.toClickTheButtonToCompleteLogin()</td>
+              <td>4</td>
+              <td class="duration" data-value="171299600">0.171</td>
+              <td class="duration" data-value="171299600">0.243</td>
+              <td class="duration" data-value="685198400">0.685</td>
+              <td class="failed">75.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">FaceBookOutline.toClickTheButtonToCreateAAccountForLogin()</td>
+              <td>4</td>
+              <td class="duration" data-value="1683942200">1.683</td>
+              <td class="duration" data-value="1683942200">2.250</td>
+              <td class="duration" data-value="6735768800">6.735</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">FaceBookOutline.toFillPositiveAndNegativeInTheTextbox(String)</td>
+              <td>4</td>
+              <td class="duration" data-value="396407925">0.396</td>
+              <td class="duration" data-value="396407925">0.545</td>
+              <td class="duration" data-value="1585631700">1.585</td>
+              <td class="failed">75.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">FaceBookOutline.toLaunchTheUrlForTest()</td>
+              <td>4</td>
+              <td class="duration" data-value="1238213350">1.238</td>
+              <td class="duration" data-value="1238213350">1.706</td>
+              <td class="duration" data-value="4952853400">4.952</td>
+              <td class="failed">75.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">FaceBookOutline.toPassPositiveAndNegativeInTheTextbox(String)</td>
+              <td>4</td>
+              <td class="duration" data-value="170476600">0.170</td>
+              <td class="duration" data-value="170476600">0.295</td>
+              <td class="duration" data-value="681906400">0.681</td>
+              <td class="failed">75.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">FaceBookOutline.toPassValuesToForFirstname(String)</td>
+              <td>4</td>
+              <td class="duration" data-value="891577525">0.891</td>
+              <td class="duration" data-value="891577525">1.042</td>
+              <td class="duration" data-value="3566310100">3.566</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">FaceBookOutline.toPassValuesToForMobileNumber(String)</td>
+              <td>4</td>
+              <td class="duration" data-value="237577825">0.237</td>
+              <td class="duration" data-value="237577825">0.317</td>
+              <td class="duration" data-value="950311300">0.950</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">FaceBookOutline.toPassValuesToForPassword(String)</td>
+              <td>4</td>
+              <td class="duration" data-value="215230750">0.215</td>
+              <td class="duration" data-value="215230750">0.225</td>
+              <td class="duration" data-value="860923000">0.860</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">FaceBookOutline.toPassValuesToForSurname(String)</td>
+              <td>4</td>
+              <td class="duration" data-value="185279875">0.185</td>
+              <td class="duration" data-value="185279875">0.228</td>
+              <td class="duration" data-value="741119500">0.741</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">FaceBookOutline.toUseEdgeBrowserWindow()</td>
+              <td>4</td>
+              <td class="duration" data-value="3266553025">3.266</td>
+              <td class="duration" data-value="3266553025">3.441</td>
+              <td class="duration" data-value="13066212100">13.066</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">FaceBookOutline.toUseFacebookUrlToCreateAccount()</td>
+              <td>4</td>
+              <td class="duration" data-value="1977738375">1.977</td>
+              <td class="duration" data-value="1977738375">2.275</td>
+              <td class="duration" data-value="7910953500">7.910</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">FaceBookOutline.toUseFirefoxBrowserConfiguration()</td>
+              <td>4</td>
+              <td class="duration" data-value="5484203550">5.484</td>
+              <td class="duration" data-value="5484203550">8.924</td>
+              <td class="duration" data-value="21936814200">21.936</td>
+              <td class="failed">75.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">Hooks.postCond()</td>
+              <td>8</td>
+              <td class="duration" data-value="162187">0.000</td>
+              <td class="duration" data-value="162187">0.000</td>
+              <td class="duration" data-value="1297500">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">Hooks.postCond1(Scenario)</td>
+              <td>8</td>
+              <td class="duration" data-value="15138587">0.015</td>
+              <td class="duration" data-value="15138587">0.120</td>
+              <td class="duration" data-value="121108700">0.121</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">Hooks.preCond()</td>
+              <td>8</td>
+              <td class="duration" data-value="205700">0.000</td>
+              <td class="duration" data-value="205700">0.000</td>
+              <td class="duration" data-value="1645600">0.001</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">Hooks.preCond1()</td>
+              <td>8</td>
+              <td class="duration" data-value="1667989225">1.667</td>
+              <td class="duration" data-value="1667989225">2.086</td>
+              <td class="duration" data-value="13343913800">13.343</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                      <tr>
+              <td class="location">Hooks.preCond2()</td>
+              <td>8</td>
+              <td class="duration" data-value="14712675">0.014</td>
+              <td class="duration" data-value="14712675">0.048</td>
+              <td class="duration" data-value="117701400">0.117</td>
+              <td class="failed">87.50%</td>
+            </tr>
+                      <tr>
+              <td class="location">LoginAndCreateAccount.toUseSubmitButtonToFinishEntries()</td>
+              <td>4</td>
+              <td class="duration" data-value="174754500">0.174</td>
+              <td class="duration" data-value="174754500">0.217</td>
+              <td class="duration" data-value="699018000">0.699</td>
+              <td class="passed">100.00%</td>
+            </tr>
+                  </tbody>
+
+        <tfoot class="total">
+          <tr>
+            <td>18</td>
+            <td>92</td>
+            <td class="duration">0.847</td>
+            <td class="duration">21.936</td>
+            <td class="duration">1:17.958</td>
+            <td>Totals</td>
+          </tr>
+        </tfoot>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>
